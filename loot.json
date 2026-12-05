@@ -1,0 +1,3034 @@
+[
+  {
+    "id": "MountsForever",
+    "name": "Seasonal",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Seasonal",
+        "items": [
+          13325
+        ]
+      },
+      {
+        "boss": "Drops",
+        "items": [
+          13335
+        ]
+      },
+      {
+        "boss": "Quest",
+        "items": [
+          269671
+        ]
+      },
+      {
+        "boss": "Vendor",
+        "items": [
+          262766
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          265838
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CompanionsForever",
+    "name": "Crafting",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Crafting",
+        "items": [
+          15996
+        ]
+      },
+      {
+        "boss": "Drops",
+        "items": [
+          8494
+        ]
+      },
+      {
+        "boss": "Quest",
+        "items": [
+          12264
+        ]
+      },
+      {
+        "boss": "Vendor",
+        "items": [
+          11023
+        ]
+      },
+      {
+        "boss": "World Events",
+        "items": [
+          21305
+        ]
+      },
+      {
+        "boss": "Unobtainable",
+        "items": [
+          13582
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          13342
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TabardsForever",
+    "name": "Quest",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Quest",
+        "items": [
+          275042
+        ]
+      },
+      {
+        "boss": "Vendor",
+        "items": [
+          262764
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          276502
+        ]
+      },
+      {
+        "boss": "Unobtainable",
+        "items": [
+          19160
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DarkmoonForever",
+    "name": "Classic",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Classic",
+        "items": [
+          19228
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GurubashiArenaForever",
+    "name": "Gurubashi Arena",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Gurubashi Arena",
+        "items": [
+          18709
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LunarFestivalForever",
+    "name": "Lunar Festival",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Lunar Festival",
+        "items": [
+          21100
+        ]
+      },
+      {
+        "boss": "Lunar Festival Fireworks Pack",
+        "items": [
+          21558
+        ]
+      },
+      {
+        "boss": "Lucky Red Envelope",
+        "items": [
+          21540
+        ]
+      },
+      {
+        "boss": "Plans",
+        "items": [
+          21722
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ValentinedayForever",
+    "name": "Love is in the Air",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Love is in the Air",
+        "items": [
+          22206
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NoblegardenForever",
+    "name": "Noblegarden",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Brightly Colored Egg",
+        "items": [
+          19028
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ChildrensWeekForever",
+    "name": "Childrens Week",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Childrens Week",
+        "items": [
+          23007
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MidsummerFestivalForever",
+    "name": "Midsummer Festival",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Midsummer Festival",
+        "items": [
+          23379
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HarvestFestivalForever",
+    "name": "Harvest Festival",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Harvest Festival",
+        "items": [
+          19697
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HalloweenForever",
+    "name": "Hallow's End",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Hallow's End",
+        "items": [
+          20400
+        ]
+      },
+      {
+        "boss": "Hallow's End",
+        "items": [
+          20410
+        ]
+      },
+      {
+        "boss": "Hallow's End",
+        "items": [
+          20561
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WinterVeilForever",
+    "name": "Feast of Winter Veil",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Misc",
+        "items": [
+          21525
+        ]
+      },
+      {
+        "boss": "Gaily Wrapped Present",
+        "items": [
+          21301
+        ]
+      },
+      {
+        "boss": "Festive Gift",
+        "items": [
+          21328
+        ]
+      },
+      {
+        "boss": "Smokywood Pastures Special Gift",
+        "items": [
+          17706
+        ]
+      },
+      {
+        "boss": "Gently Shaken Gift",
+        "items": [
+          21235
+        ]
+      },
+      {
+        "boss": "Smokywood Pastures",
+        "items": [
+          17201
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AQOpeningForever",
+    "name": "AQ opening",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "AQ opening",
+        "items": [
+          21138
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScourgeInvasionForever",
+    "name": "Scourge Invasion",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Scourge Invasion",
+        "items": [
+          23123
+        ]
+      },
+      {
+        "boss": "Scarlet Monastery - Graveyard",
+        "items": [
+          23169
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TarnishedUndermineRealForever",
+    "name": "Tarnished Undermine Real",
+    "source_file": "collections_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Belts",
+        "items": [
+          272405
+        ]
+      },
+      {
+        "boss": "Supply Crate Contents",
+        "items": [
+          272151
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Mounts",
+    "name": "Faction Mounts",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Drops",
+        "items": [
+          13335
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Companions",
+    "name": "Crafting",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Crafting",
+        "items": [
+          15996
+        ]
+      },
+      {
+        "boss": "Drops",
+        "items": [
+          8494
+        ]
+      },
+      {
+        "boss": "Quest",
+        "items": [
+          12264
+        ]
+      },
+      {
+        "boss": "Vendor",
+        "items": [
+          11023
+        ]
+      },
+      {
+        "boss": "World Events",
+        "items": [
+          21305
+        ]
+      },
+      {
+        "boss": "Unobtainable",
+        "items": [
+          13582
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Tabards",
+    "name": "Capitals",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Arena",
+        "items": [
+          45983
+        ]
+      },
+      {
+        "boss": "Unobtainable",
+        "items": [
+          19160
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Darkmoon",
+    "name": "Classic",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Classic",
+        "items": [
+          19228
+        ]
+      },
+      {
+        "boss": "BC",
+        "items": [
+          31907
+        ]
+      },
+      {
+        "boss": "Wrath",
+        "items": [
+          44276
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GurubashiArena",
+    "name": "Gurubashi Arena",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Gurubashi Arena",
+        "items": [
+          18709
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LunarFestival",
+    "name": "Lunar Festival",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Lunar Festival",
+        "items": [
+          21100
+        ]
+      },
+      {
+        "boss": "Lunar Festival Fireworks Pack",
+        "items": [
+          21558
+        ]
+      },
+      {
+        "boss": "Lucky Red Envelope",
+        "items": [
+          21540
+        ]
+      },
+      {
+        "boss": "Plans",
+        "items": [
+          21722
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Valentineday",
+    "name": "Love is in the Air",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Love is in the Air",
+        "items": [
+          22206
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Noblegarden",
+    "name": "Noblegarden",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Brightly Colored Egg",
+        "items": [
+          19028
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ChildrensWeek",
+    "name": "Childrens Week",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Childrens Week",
+        "items": [
+          23007
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MidsummerFestival",
+    "name": "Midsummer Festival",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Midsummer Festival",
+        "items": [
+          23379
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HarvestFestival",
+    "name": "Harvest Festival",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Harvest Festival",
+        "items": [
+          19697
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Halloween",
+    "name": "Hallow's End",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Hallow's End",
+        "items": [
+          20400
+        ]
+      },
+      {
+        "boss": "Hallow's End",
+        "items": [
+          20410
+        ]
+      },
+      {
+        "boss": "Hallow's End",
+        "items": [
+          20561
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WinterVeil",
+    "name": "Feast of Winter Veil",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Misc",
+        "items": [
+          21525
+        ]
+      },
+      {
+        "boss": "Gaily Wrapped Present",
+        "items": [
+          21301
+        ]
+      },
+      {
+        "boss": "Festive Gift",
+        "items": [
+          21328
+        ]
+      },
+      {
+        "boss": "Smokywood Pastures Special Gift",
+        "items": [
+          17706
+        ]
+      },
+      {
+        "boss": "Gently Shaken Gift",
+        "items": [
+          21235
+        ]
+      },
+      {
+        "boss": "Smokywood Pastures",
+        "items": [
+          17201
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AQOpening",
+    "name": "AQ opening",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "AQ opening",
+        "items": [
+          21138
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScourgeInvasion",
+    "name": "Scourge Invasion",
+    "source_file": "collections_data.lua",
+    "bosses": [
+      {
+        "boss": "Scourge Invasion",
+        "items": [
+          23123
+        ]
+      },
+      {
+        "boss": "Scarlet Monastery - Graveyard",
+        "items": [
+          23169
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AlchemyForever",
+    "name": "Flasks",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Flasks",
+        "items": [
+          17635
+        ]
+      },
+      {
+        "boss": "Transmutes",
+        "items": [
+          17560
+        ]
+      },
+      {
+        "boss": "Healing/Mana Potions",
+        "items": [
+          2332
+        ]
+      },
+      {
+        "boss": "Protection Potions",
+        "items": [
+          17574
+        ]
+      },
+      {
+        "boss": "Util Potions",
+        "items": [
+          11464
+        ]
+      },
+      {
+        "boss": "Stat Elixirs",
+        "items": [
+          24368
+        ]
+      },
+      {
+        "boss": "Special Elixirs",
+        "items": [
+          26277
+        ]
+      },
+      {
+        "boss": "Misc Elixirs",
+        "items": [
+          11478
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          17632
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1263005
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlacksmithingForever",
+    "name": "Weapons",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Weapons",
+        "items": [
+          23638
+        ]
+      },
+      {
+        "boss": "Weapons",
+        "items": [
+          23639
+        ]
+      },
+      {
+        "boss": "Enhancements",
+        "items": [
+          9964
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          20201
+        ]
+      },
+      {
+        "boss": "Acolyte's Set",
+        "items": [
+          1252265
+        ]
+      },
+      {
+        "boss": "Crusader's Set",
+        "items": [
+          1252266
+        ]
+      },
+      {
+        "boss": "Guard's Set",
+        "items": [
+          1252263
+        ]
+      },
+      {
+        "boss": "Protector's Set",
+        "items": [
+          1252264
+        ]
+      },
+      {
+        "boss": "Veteran's Set",
+        "items": [
+          1252262
+        ]
+      },
+      {
+        "boss": "Azure Set",
+        "items": [
+          1301448
+        ]
+      },
+      {
+        "boss": "Cloudy Set",
+        "items": [
+          1301424
+        ]
+      },
+      {
+        "boss": "Sterling Set",
+        "items": [
+          1252232
+        ]
+      },
+      {
+        "boss": "Hard Set",
+        "items": [
+          1252282
+        ]
+      },
+      {
+        "boss": "Justicar's Set",
+        "items": [
+          1252309
+        ]
+      },
+      {
+        "boss": "Officer's Set",
+        "items": [
+          1252305
+        ]
+      },
+      {
+        "boss": "Prefect's Set",
+        "items": [
+          1252308
+        ]
+      },
+      {
+        "boss": "Sentinel's Set",
+        "items": [
+          1252306
+        ]
+      },
+      {
+        "boss": "Warder's Set",
+        "items": [
+          1252307
+        ]
+      },
+      {
+        "boss": "Shining Set",
+        "items": [
+          1252289
+        ]
+      },
+      {
+        "boss": "Blessed Set",
+        "items": [
+          1252336
+        ]
+      },
+      {
+        "boss": "Justice Set",
+        "items": [
+          1292951
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1263041
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EnchantingForever",
+    "name": "Oil",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Oil",
+        "items": [
+          25130
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          20051
+        ]
+      },
+      {
+        "boss": "Necklace - Enhancements",
+        "items": [
+          1249059
+        ]
+      },
+      {
+        "boss": "Off Hand - Enhancements",
+        "items": [
+          1219578
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1263056
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EngineeringForever",
+    "name": "Armor",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Armor",
+        "items": [
+          22797
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          24357
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          19830
+        ]
+      },
+      {
+        "boss": "Weapons",
+        "items": [
+          22795
+        ]
+      },
+      {
+        "boss": "Fireworks",
+        "items": [
+          26443
+        ]
+      },
+      {
+        "boss": "Pets",
+        "items": [
+          19793
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          23080
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1263034
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TailoringForever",
+    "name": "Armor",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Armor",
+        "items": [
+          28208
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28481
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28482
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28207
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          24093
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28205
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          23667
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          12085
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          24902
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28209
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          18560
+        ]
+      },
+      {
+        "boss": "Azure Set",
+        "items": [
+          1301466
+        ]
+      },
+      {
+        "boss": "Cloudy Set",
+        "items": [
+          1301442
+        ]
+      },
+      {
+        "boss": "Flame Set",
+        "items": [
+          1257372
+        ]
+      },
+      {
+        "boss": "Pearly Set",
+        "items": [
+          1257374
+        ]
+      },
+      {
+        "boss": "Pristine Set",
+        "items": [
+          1257370
+        ]
+      },
+      {
+        "boss": "Shadow Set",
+        "items": [
+          1257373
+        ]
+      },
+      {
+        "boss": "Shining Set",
+        "items": [
+          1257375
+        ]
+      },
+      {
+        "boss": "Silky Set",
+        "items": [
+          1257371
+        ]
+      },
+      {
+        "boss": "Filigreed Set",
+        "items": [
+          1257378
+        ]
+      },
+      {
+        "boss": "Black Set",
+        "items": [
+          1257429
+        ]
+      },
+      {
+        "boss": "Earthen Set",
+        "items": [
+          1257425
+        ]
+      },
+      {
+        "boss": "Fiery Set",
+        "items": [
+          1257428
+        ]
+      },
+      {
+        "boss": "Frothing Set",
+        "items": [
+          1257427
+        ]
+      },
+      {
+        "boss": "Gilded Set",
+        "items": [
+          1257426
+        ]
+      },
+      {
+        "boss": "Golden Set",
+        "items": [
+          1257430
+        ]
+      },
+      {
+        "boss": "Radiant Set",
+        "items": [
+          1257431
+        ]
+      },
+      {
+        "boss": "Stormcloth Set",
+        "items": [
+          12063
+        ]
+      },
+      {
+        "boss": "Earthenweave Set",
+        "items": [
+          1257464
+        ]
+      },
+      {
+        "boss": "Ghostweave Set",
+        "items": [
+          1257462
+        ]
+      },
+      {
+        "boss": "Demonheart Set",
+        "items": [
+          1292980
+        ]
+      },
+      {
+        "boss": "Manaflare Set",
+        "items": [
+          1292944
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1263032
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LeatherworkingForever",
+    "name": "Armor",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Armor",
+        "items": [
+          22927
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          22727
+        ]
+      },
+      {
+        "boss": "Azure Set",
+        "items": [
+          1301454
+        ]
+      },
+      {
+        "boss": "Cloudy Set",
+        "items": [
+          1301430
+        ]
+      },
+      {
+        "boss": "Brawler's Set",
+        "items": [
+          1255142
+        ]
+      },
+      {
+        "boss": "Defender's Set",
+        "items": [
+          1255140
+        ]
+      },
+      {
+        "boss": "Stormrider's Set",
+        "items": [
+          1255138
+        ]
+      },
+      {
+        "boss": "Totemic Set",
+        "items": [
+          1255139
+        ]
+      },
+      {
+        "boss": "Trapper's Set",
+        "items": [
+          1255141
+        ]
+      },
+      {
+        "boss": "Wisdom's Set",
+        "items": [
+          1255137
+        ]
+      },
+      {
+        "boss": "Mender's Set",
+        "items": [
+          1255075
+        ]
+      },
+      {
+        "boss": "Prowler's Set",
+        "items": [
+          1255081
+        ]
+      },
+      {
+        "boss": "Skirmisher's Set",
+        "items": [
+          1255077
+        ]
+      },
+      {
+        "boss": "Skulker's Set",
+        "items": [
+          1255080
+        ]
+      },
+      {
+        "boss": "Skycaller's Set",
+        "items": [
+          1255076
+        ]
+      },
+      {
+        "boss": "Stalker's Set",
+        "items": [
+          1255079
+        ]
+      },
+      {
+        "boss": "Warden's Set",
+        "items": [
+          1255078
+        ]
+      },
+      {
+        "boss": "Charged Set",
+        "items": [
+          1254998
+        ]
+      },
+      {
+        "boss": "Supple Set",
+        "items": [
+          1254999
+        ]
+      },
+      {
+        "boss": "Blue Set",
+        "items": [
+          1255048
+        ]
+      },
+      {
+        "boss": "Tooled Set",
+        "items": [
+          1255049
+        ]
+      },
+      {
+        "boss": "Grimstitch Set",
+        "items": [
+          1292968
+        ]
+      },
+      {
+        "boss": "Grovekeeper Set",
+        "items": [
+          1292932
+        ]
+      },
+      {
+        "boss": "Spiritcaller Set",
+        "items": [
+          1299917
+        ]
+      },
+      {
+        "boss": "Wildstalker's Set",
+        "items": [
+          1292938
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1263031
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MiningForever",
+    "name": "Smelting",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Smelting",
+        "items": [
+          22967
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1262975
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HerbalismForever",
+    "name": "Artisan",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Artisan",
+        "items": [
+          13467
+        ]
+      },
+      {
+        "boss": "Expert",
+        "items": [
+          8836
+        ]
+      },
+      {
+        "boss": "Journeyman",
+        "items": [
+          3357
+        ]
+      },
+      {
+        "boss": "Apprentice",
+        "items": [
+          2450
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          273106
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SkinningForever",
+    "name": "Hides",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Hides",
+        "items": [
+          783
+        ]
+      },
+      {
+        "boss": "Scales",
+        "items": [
+          7286
+        ]
+      },
+      {
+        "boss": "Special",
+        "items": [
+          15423
+        ]
+      },
+      {
+        "boss": "Raid Bosses",
+        "items": [
+          15410
+        ]
+      },
+      {
+        "boss": "Tanning",
+        "items": [
+          22331
+        ]
+      },
+      {
+        "boss": "Cured Hides",
+        "items": [
+          19047
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CookingForever",
+    "name": "Skill",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Skill",
+        "items": [
+          18241
+        ]
+      },
+      {
+        "boss": "Special",
+        "items": [
+          15906
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1283400
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FirstAidForever",
+    "name": "Healing Potions",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Healing Potions",
+        "items": [
+          1244436
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          1262996
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FishingForever",
+    "name": "Fishes",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Fishes",
+        "items": [
+          13888
+        ]
+      },
+      {
+        "boss": "Blueprints",
+        "items": [
+          273141
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MageScrollsForever",
+    "name": "Study",
+    "source_file": "crafting_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Study",
+        "items": [
+          1302508
+        ]
+      },
+      {
+        "boss": "Imbue Scrolls",
+        "items": [
+          277500
+        ]
+      },
+      {
+        "boss": "Combat Scrolls",
+        "items": [
+          277499
+        ]
+      },
+      {
+        "boss": "Utility Scrolls",
+        "items": [
+          213564
+        ]
+      },
+      {
+        "boss": "Weapon Scrolls",
+        "items": [
+          277504
+        ]
+      },
+      {
+        "boss": "Comprehension",
+        "items": [
+          215257
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Alchemy",
+    "name": "Flasks",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Flasks",
+        "items": [
+          17635
+        ]
+      },
+      {
+        "boss": "Transmutes",
+        "items": [
+          17560
+        ]
+      },
+      {
+        "boss": "Healing/Mana Potions",
+        "items": [
+          17556
+        ]
+      },
+      {
+        "boss": "Protection Potions",
+        "items": [
+          17574
+        ]
+      },
+      {
+        "boss": "Util Potions",
+        "items": [
+          11464
+        ]
+      },
+      {
+        "boss": "Stat Elixirs",
+        "items": [
+          24368
+        ]
+      },
+      {
+        "boss": "Special Elixirs",
+        "items": [
+          26277
+        ]
+      },
+      {
+        "boss": "Misc Elixirs",
+        "items": [
+          11478
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          17632
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Blacksmithing",
+    "name": "Weapons",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Weapons",
+        "items": [
+          23638
+        ]
+      },
+      {
+        "boss": "Weapons",
+        "items": [
+          23639
+        ]
+      },
+      {
+        "boss": "Enhancements",
+        "items": [
+          9964
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          20201
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Enchanting",
+    "name": "Oil",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Oil",
+        "items": [
+          25130
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          20051
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Engineering",
+    "name": "Armor",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Armor",
+        "items": [
+          22797
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          24357
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          19830
+        ]
+      },
+      {
+        "boss": "Weapons",
+        "items": [
+          22795
+        ]
+      },
+      {
+        "boss": "Fireworks",
+        "items": [
+          26443
+        ]
+      },
+      {
+        "boss": "Pets",
+        "items": [
+          19793
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          23080
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Tailoring",
+    "name": "Armor",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Armor",
+        "items": [
+          28208
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28481
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28482
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28207
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          24093
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28205
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          23667
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          12085
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          24902
+        ]
+      },
+      {
+        "boss": "Armor",
+        "items": [
+          28209
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          18560
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Leatherworking",
+    "name": "Armor",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Armor",
+        "items": [
+          22927
+        ]
+      },
+      {
+        "boss": "Misc",
+        "items": [
+          22331
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Mining",
+    "name": "Smelting",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Smelting",
+        "items": [
+          22967
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Herbalism",
+    "name": "Artisan",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Artisan",
+        "items": [
+          13467
+        ]
+      },
+      {
+        "boss": "Expert",
+        "items": [
+          8836
+        ]
+      },
+      {
+        "boss": "Journeyman",
+        "items": [
+          3357
+        ]
+      },
+      {
+        "boss": "Apprentice",
+        "items": [
+          2450
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Cooking",
+    "name": "Special",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Special",
+        "items": [
+          15906
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Fishing",
+    "name": "Fishes",
+    "source_file": "crafting_data.lua",
+    "bosses": [
+      {
+        "boss": "Fishes",
+        "items": [
+          13888
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WailingCaverns",
+    "name": "Lord Cobrahn",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          10413
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheDeadmines",
+    "name": "Rhahk'Zor",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Defias Gunpowder",
+        "items": [
+          5397
+        ]
+      },
+      {
+        "boss": "Trash Mobs",
+        "items": [
+          8492
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ShadowfangKeep",
+    "name": "Rethilgore",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          2292
+        ]
+      },
+      {
+        "boss": "Jordan's Smithing Hammer",
+        "items": [
+          6895
+        ]
+      },
+      {
+        "boss": "The Book of Ur",
+        "items": [
+          6283
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlackfathomDeeps",
+    "name": "Ghamoo-ra",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          1486
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheStockade",
+    "name": "Kam Deepfury",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          1076
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Gnomeregan",
+    "name": "Techbot",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          9508
+        ]
+      }
+    ]
+  },
+  {
+    "id": "RazorfenKraul",
+    "name": "Aggem Thorncurse",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          2264
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryGraveyard",
+    "name": "Interrogator Vishas",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryLibrary",
+    "name": "Houndmaster Loksey",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      },
+      {
+        "boss": "Doan's Strongbox",
+        "items": [
+          7146
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryArmory",
+    "name": "Herod",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryCathedral",
+    "name": "High Inquisitor Fairbanks",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "RazorfenDowns",
+    "name": "Tuten'kash",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          10574
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Uldaman",
+    "name": "Eric \\",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          9431
+        ]
+      },
+      {
+        "boss": "Baelog's Chest",
+        "items": [
+          7740
+        ]
+      },
+      {
+        "boss": "Conspicuous Urn",
+        "items": [
+          7671
+        ]
+      },
+      {
+        "boss": "Shadowforge Cache",
+        "items": [
+          7669
+        ]
+      },
+      {
+        "boss": "Tablet of Will",
+        "items": [
+          5824
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Zul'Farrak",
+    "name": "Antu'sul",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          9512
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheTempleOfAtal'Hakkar",
+    "name": "Balcony Minibosses",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          10630
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlackrockDepths",
+    "name": "Lord Roccor",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          12549
+        ]
+      },
+      {
+        "boss": "Plans",
+        "items": [
+          11614
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LowerBlackrockSpire",
+    "name": "Lower Blackrock Spire",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          14513
+        ]
+      }
+    ]
+  },
+  {
+    "id": "UpperBlackrockSpire",
+    "name": "Upper Blackrock Spire",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          24102
+        ]
+      },
+      {
+        "boss": "Darkstone Tablet",
+        "items": [
+          12358
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DireMaulEast",
+    "name": "Dire Maul East",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          18289
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DireMaulWest",
+    "name": "Dire Maul West",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          18340
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DireMaulNorth",
+    "name": "Dire Maul North",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Knot Thimblejack's Cache",
+        "items": [
+          18414
+        ]
+      },
+      {
+        "boss": "Tribute",
+        "items": [
+          18538
+        ]
+      },
+      {
+        "boss": "Trash",
+        "items": [
+          18250
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Scholomance",
+    "name": "Blood Steward of Kirtonos",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          16685
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Stratholme",
+    "name": "Skul",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          16697
+        ]
+      },
+      {
+        "boss": "Plans",
+        "items": [
+          12827
+        ]
+      },
+      {
+        "boss": "Atiesh",
+        "items": [
+          22736
+        ]
+      },
+      {
+        "boss": "Sothos and Jarien's Heirlooms",
+        "items": [
+          22327
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MoltenCore",
+    "name": "Lucifron",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "All bosses",
+        "items": [
+          18264
+        ]
+      },
+      {
+        "boss": "Trash",
+        "items": [
+          16817
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Zul'Gurub",
+    "name": "High Priestess Jeklik",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "High Priest Shared loot",
+        "items": [
+          22721
+        ]
+      },
+      {
+        "boss": "Trash",
+        "items": [
+          20263
+        ]
+      },
+      {
+        "boss": "Enchants",
+        "items": [
+          19789
+        ]
+      },
+      {
+        "boss": "Muddy Churning Waters",
+        "items": [
+          19975
+        ]
+      },
+      {
+        "boss": "Jinxed Hoodoo Pile",
+        "items": [
+          19727
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlackwingLair",
+    "name": "Razorgore the Untamed",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          19436
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheRuinsofAhnQiraj",
+    "name": "Kurinnaxx",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          21804
+        ]
+      },
+      {
+        "boss": "Class books",
+        "items": [
+          21284
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheTempleofAhnQiraj",
+    "name": "The Prophet Skeram",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          21838
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Naxxramas",
+    "name": "Anub'Rekhan",
+    "source_file": "dungeons_data.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          23664
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WailingCaverns",
+    "name": "Lord Cobrahn",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          10413
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheDeadmines",
+    "name": "Rhahk'Zor",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Defias Gunpowder",
+        "items": [
+          5397
+        ]
+      },
+      {
+        "boss": "Trash Mobs",
+        "items": [
+          8492
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ShadowfangKeep",
+    "name": "Rethilgore",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          2292
+        ]
+      },
+      {
+        "boss": "Jordan's Smithing Hammer",
+        "items": [
+          6895
+        ]
+      },
+      {
+        "boss": "The Book of Ur",
+        "items": [
+          6283
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlackfathomDeeps",
+    "name": "Ghamoo-ra",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          1486
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheStockade",
+    "name": "Kam Deepfury",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          1076
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Gnomeregan",
+    "name": "Techbot",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          9508
+        ]
+      }
+    ]
+  },
+  {
+    "id": "RazorfenKraul",
+    "name": "Aggem Thorncurse",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          2264
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryGraveyard",
+    "name": "Interrogator Vishas",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryLibrary",
+    "name": "Houndmaster Loksey",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      },
+      {
+        "boss": "Doan's Strongbox",
+        "items": [
+          7146
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryArmory",
+    "name": "Herod",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonasteryCathedral",
+    "name": "High Inquisitor Fairbanks",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ScarletMonastery",
+    "name": "Interrogator Vishas",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Graveyard",
+        "items": [
+          5819
+        ]
+      },
+      {
+        "boss": "Library",
+        "items": [
+          5819
+        ]
+      },
+      {
+        "boss": "Armory",
+        "items": [
+          5819
+        ]
+      },
+      {
+        "boss": "Cathedral",
+        "items": [
+          5819
+        ]
+      }
+    ]
+  },
+  {
+    "id": "RazorfenDowns",
+    "name": "Tuten'kash",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          10574
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Uldaman",
+    "name": "Eric \\",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          9431
+        ]
+      },
+      {
+        "boss": "Baelog's Chest",
+        "items": [
+          7740
+        ]
+      },
+      {
+        "boss": "Shadowforge Cache",
+        "items": [
+          7669
+        ]
+      },
+      {
+        "boss": "Tablet of Will",
+        "items": [
+          5824
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Zul'Farrak",
+    "name": "Antu'sul",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          9512
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheTempleOfAtal'Hakkar",
+    "name": "Balcony Minibosses",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          10630
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlackrockDepths",
+    "name": "Lord Roccor",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          12549
+        ]
+      },
+      {
+        "boss": "Plans",
+        "items": [
+          11614
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LowerBlackrockSpire",
+    "name": "Lower Blackrock Spire",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          14513
+        ]
+      }
+    ]
+  },
+  {
+    "id": "UpperBlackrockSpire",
+    "name": "Upper Blackrock Spire",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          24102
+        ]
+      },
+      {
+        "boss": "Darkstone Tablet",
+        "items": [
+          12358
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DireMaulEast",
+    "name": "Dire Maul East",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          18289
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DireMaulWest",
+    "name": "Dire Maul West",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          18340
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DireMaulNorth",
+    "name": "Dire Maul North",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Knot Thimblejack's Cache",
+        "items": [
+          18414
+        ]
+      },
+      {
+        "boss": "Tribute",
+        "items": [
+          18538
+        ]
+      },
+      {
+        "boss": "Trash",
+        "items": [
+          18250
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Scholomance",
+    "name": "Blood Steward of Kirtonos",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          16685
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Stratholme",
+    "name": "Skul",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          16697
+        ]
+      },
+      {
+        "boss": "Plans",
+        "items": [
+          12827
+        ]
+      },
+      {
+        "boss": "Atiesh",
+        "items": [
+          22736
+        ]
+      },
+      {
+        "boss": "Sothos and Jarien's Heirlooms",
+        "items": [
+          22327
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MoltenCore",
+    "name": "Lucifron",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "All bosses",
+        "items": [
+          18264
+        ]
+      },
+      {
+        "boss": "Trash",
+        "items": [
+          16817
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Zul'Gurub",
+    "name": "High Priestess Jeklik",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Shared loot",
+        "items": [
+          22721
+        ]
+      },
+      {
+        "boss": "Trash",
+        "items": [
+          20263
+        ]
+      },
+      {
+        "boss": "Enchants",
+        "items": [
+          19789
+        ]
+      },
+      {
+        "boss": "Muddy Churning Waters",
+        "items": [
+          19975
+        ]
+      },
+      {
+        "boss": "Jinxed Hoodoo Pile",
+        "items": [
+          19727
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BlackwingLair",
+    "name": "Razorgore the Untamed",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          19436
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheRuinsofAhnQiraj",
+    "name": "Kurinnaxx",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          21804
+        ]
+      },
+      {
+        "boss": "Class books",
+        "items": [
+          21284
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheTempleofAhnQiraj",
+    "name": "The Prophet Skeram",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          21838
+        ]
+      },
+      {
+        "boss": "Ahn'Qiraj scarabs",
+        "items": [
+          20876
+        ]
+      },
+      {
+        "boss": "Ahn'Qiraj enchants",
+        "items": [
+          20728
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Naxxramas",
+    "name": "Anub'Rekhan",
+    "source_file": "dungeons_data_p1_p4.lua",
+    "bosses": [
+      {
+        "boss": "Trash",
+        "items": [
+          23664
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BarkskinBurrow",
+    "name": "Quest Rewards",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Quest Rewards",
+        "items": [
+          269741
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NightclawDruids",
+    "name": "Cloudy plans and patterns",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Cloudy plans and patterns",
+        "items": [
+          276928
+        ]
+      },
+      {
+        "boss": "Azure plans and patterns",
+        "items": [
+          276952
+        ]
+      },
+      {
+        "boss": "Other",
+        "items": [
+          280347
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GuardiansOfHyjal",
+    "name": "Rhylin Stonethorn",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Rhylin Stonethorn",
+        "items": [
+          274025
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Powderfuse",
+    "name": "Friz Frazzlespark",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Friz Frazzlespark",
+        "items": [
+          276199
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BootyBay",
+    "name": "Gezzy Gunkgear",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Gezzy Gunkgear",
+        "items": [
+          274022
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Gadgetzan",
+    "name": "Rettrick",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Rettrick",
+        "items": [
+          274023
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Everlook",
+    "name": "Zippie Fizzbolt",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Zippie Fizzbolt",
+        "items": [
+          274024
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Ratchet",
+    "name": "Winklespark",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Winklespark",
+        "items": [
+          274021
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TheWatchers",
+    "name": "Rewards",
+    "source_file": "factions_data-forever.lua",
+    "bosses": [
+      {
+        "boss": "Rewards",
+        "items": [
+          275968
+        ]
+      }
+    ]
+  }
+]

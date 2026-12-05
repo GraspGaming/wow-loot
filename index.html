@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Classic Loot Browser</title>
+  <style>
+    :root {
+      --bg: #111318;
+      --card: #1b1f29;
+      --border: #2c3344;
+      --gold: #f5c542;
+      --text: #e8ecf4;
+      --muted: #9aa4b8;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 80px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #161922;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    h1 {
+      margin: 0 0 10px 0;
+      font-size: 18px;
+      color: var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .controls { display: flex; gap: 8px; }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 15px;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .tab {
+      flex: 1;
+      padding: 8px;
+      text-align: center;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--gold);
+      color: #111;
+      border-color: var(--gold);
+    }
+    main { padding: 14px 16px; }
+    .boss-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .boss-header {
+      padding: 14px 16px;
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .boss-count {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--bg);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .item-list {
+      border-top: 1px solid var(--border);
+      padding: 8px 12px;
+      display: none;
+    }
+    .boss-card.open .item-list { display: block; }
+    .item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 4px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .item-row:last-child { border-bottom: none; }
+    .item-link {
+      color: #a335ee;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .star-btn {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .star-btn.saved {
+      color: var(--gold);
+      border-color: var(--gold);
+      background: rgba(245, 197, 66, 0.12);
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 20px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>
+      <span>AtlasLoot Mobile</span>
+      <span id="stats" style="font-size:12px;color:var(--muted);font-weight:normal;">Loading...</span>
+    </h1>
+    <div class="controls">
+      <select id="instanceSelect"></select>
+    </div>
+    <div class="controls" style="margin-top:8px;">
+      <input type="search" id="searchInput" placeholder="Filter by boss name or item ID..." />
+    </div>
+    <div class="tabs">
+      <div class="tab active" id="tabBrowse" onclick="setTab('browse')">Browse Loot</div>
+      <div class="tab" id="tabWishlist" onclick="setTab('wishlist')">Wishlist (<span id="wishCount">0</span>)</div>
+    </div>
+  </header>
+
+  <main id="content"></main>
+
+  <script>
+    let lootData = [];
+    let currentTab = 'browse';
+    let wishlist = JSON.parse(localStorage.getItem('wow_loot_wishlist') || '[]');
+
+    async function init() {
+      try {
+        const res = await fetch('./loot.json');
+        lootData = await res.json();
+        populateInstances();
+        updateWishCount();
+        render();
+      } catch (err) {
+        document.getElementById('content').innerHTML =
+          '<div class="empty">Could not load <b>loot.json</b>.<br>Make sure index.html and loot.json are in the same folder and served over HTTP/HTTPS.</div>';
+      }
+    }
+
+    function populateInstances() {
+      const sel = document.getElementById('instanceSelect');
+      sel.innerHTML = lootData.map((inst, idx) =>
+        `<option value="${idx}">${inst.name} (${inst.bosses.length})</option>`
+      ).join('');
+      sel.addEventListener('change', render);
+      document.getElementById('searchInput').addEventListener('input', render);
+    }
+
+    function setTab(tab) {
+      currentTab = tab;
+      document.getElementById('tabBrowse').classList.toggle('active', tab === 'browse');
+      document.getElementById('tabWishlist').classList.toggle('active', tab === 'wishlist');
+      document.getElementById('instanceSelect').style.display = tab === 'browse' ? 'block' : 'none';
+      render();
+    }
+
+    function toggleWish(itemId, bossName, instanceName) {
+      const existingIdx = wishlist.findIndex(w => w.id === itemId);
+      if (existingIdx >= 0) {
+        wishlist.splice(existingIdx, 1);
+      } else {
+        wishlist.push({ id: itemId, boss: bossName, instance: instanceName });
+      }
+      localStorage.setItem('wow_loot_wishlist', JSON.stringify(wishlist));
+      updateWishCount();
+      render();
+    }
+
+    function updateWishCount() {
+      document.getElementById('wishCount').textContent = wishlist.length;
+    }
+
+    function isSaved(id) {
+      return wishlist.some(w => w.id === id);
+    }
+
+    function render() {
+      const container = document.getElementById('content');
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+
+      if (currentTab === 'wishlist') {
+        const filtered = wishlist.filter(w =>
+          String(w.id).includes(query) ||
+          w.boss.toLowerCase().includes(query) ||
+          w.instance.toLowerCase().includes(query)
+        );
+        document.getElementById('stats').textContent = `${filtered.length} saved`;
+        if (!filtered.length) {
+          container.innerHTML = '<div class="empty">No saved items yet.<br>Tap ★ next to any item to track it here.</div>';
+          return;
+        }
+        container.innerHTML = `<div class="boss-card open"><div class="item-list" style="display:block;">` +
+          filtered.map(w => `
+            <div class="item-row">
+              <div>
+                <a class="item-link" href="https://www.wowhead.com/classic/item=${w.id}" target="_blank">Item #${w.id} ↗</a>
+                <div class="item-meta">${w.instance} — ${w.boss}</div>
+              </div>
+              <button class="star-btn saved" onclick="toggleWish(${w.id}, '${w.boss.replace(/'/g, "\\'")}', '${w.instance.replace(/'/g, "\\'")}')">★</button>
+            </div>
+          `).join('') + `</div></div>`;
+        return;
+      }
+
+      const instIdx = document.getElementById('instanceSelect').value || 0;
+      const inst = lootData[instIdx];
+      if (!inst) return;
+
+      let visibleBosses = 0;
+      let visibleItems = 0;
+
+      const html = inst.bosses.map((b, bIdx) => {
+        const bossMatches = b.boss.toLowerCase().includes(query);
+        const matchingItems = query && !bossMatches
+          ? b.items.filter(id => String(id).includes(query))
+          : b.items;
+
+        if (query && !bossMatches && matchingItems.length === 0) return '';
+
+        visibleBosses++;
+        visibleItems += matchingItems.length;
+
+        return `
+          <div class="boss-card ${query ? 'open' : ''}" id="boss-${bIdx}">
+            <div class="boss-header" onclick="document.getElementById('boss-${bIdx}').classList.toggle('open')">
+              <span>${b.boss}</span>
+              <span class="boss-count">${matchingItems.length} items</span>
+            </div>
+            <div class="item-list">
+              ${matchingItems.map(id => `
+                <div class="item-row">
+                  <div>
+                    <a class="item-link" href="https://www.wowhead.com/classic/item=${id}" target="_blank">Item #${id} ↗</a>
+                    <div class="item-meta">Tap to view stats on Wowhead Classic</div>
+                  </div>
+                  <button class="star-btn ${isSaved(id) ? 'saved' : ''}"
+                    onclick="toggleWish(${id}, '${b.boss.replace(/'/g, "\\'")}', '${inst.name.replace(/'/g, "\\'")}')">
+                    ${isSaved(id) ? '★' : '☆'}
+                  </button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('stats').textContent = `${visibleBosses} bosses • ${visibleItems} items`;
+      container.innerHTML = html || '<div class="empty">No matching bosses or items found.</div>';
+    }
+
+    init();
+  </script>
+</body>
+</html>
